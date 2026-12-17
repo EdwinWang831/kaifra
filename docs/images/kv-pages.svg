@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1248 352" width="1248" height="352" role="img" aria-labelledby="title desc">
+  <title id="title">Physical KV pages after prefill</title>
+  <desc id="desc">Four independent groups of five pages need twenty pages. Sharing four full pages and keeping four private tails needs eight. Teal is the common history, orange the remaining tokens and grey the unused space.</desc>
+  <defs>
+    <g id="full">
+      <rect width="84" height="34" rx="5" fill="#157e79"/>
+      <path d="M42 3V31" stroke="#79cbc0" stroke-width="1.5"/>
+    </g>
+    <g id="tail">
+      <rect width="84" height="34" rx="5" fill="#d4dcdf"/>
+      <path d="M5 0H42V34H5Q0 34 0 29V5Q0 0 5 0" fill="#157e79"/>
+      <path d="M42 0H72.19V34H42Z" fill="#e67845"/>
+    </g>
+  </defs>
+  <rect width="1248" height="352" rx="18" fill="#f0f5f5"/>
+  <g fill="#102735" font-family="Helvetica Neue, Arial, sans-serif">
+    <text x="58" y="63" font-weight="bold" font-size="33">20 pages</text>
+    <text x="682" y="63" font-weight="bold" font-size="33">8 pages</text>
+    <g letter-spacing="2" font-size="19" font-family="Menlo, Consolas, monospace" fill="#42606b">
+      <text x="550" y="61" text-anchor="end">INDEPENDENT</text>
+      <text x="1189" y="61" text-anchor="end">COPY-ON-WRITE</text>
+    </g>
+  </g>
+  <path d="M607 38V314M58 86H550M682 86H1189" fill="none" stroke="#c6d5d7" stroke-width="2" stroke-linecap="round"/>
+  <g transform="translate(60 113)"><use xlink:href="#full" x="0"/><use xlink:href="#full" x="96"/><use xlink:href="#full" x="192"/><use xlink:href="#full" x="288"/><use xlink:href="#tail" x="384"/></g>
+  <g transform="translate(60 167)"><use xlink:href="#full" x="0"/><use xlink:href="#full" x="96"/><use xlink:href="#full" x="192"/><use xlink:href="#full" x="288"/><use xlink:href="#tail" x="384"/></g>
+  <g transform="translate(60 221)"><use xlink:href="#full" x="0"/><use xlink:href="#full" x="96"/><use xlink:href="#full" x="192"/><use xlink:href="#full" x="288"/><use xlink:href="#tail" x="384"/></g>
+  <g transform="translate(60 275)"><use xlink:href="#full" x="0"/><use xlink:href="#full" x="96"/><use xlink:href="#full" x="192"/><use xlink:href="#full" x="288"/><use xlink:href="#tail" x="384"/></g>
+  <g transform="translate(682 194)"><use xlink:href="#full" x="0"/><use xlink:href="#full" x="96"/><use xlink:href="#full" x="192"/><use xlink:href="#full" x="288"/></g>
+  <path d="M1056 211C1080 211 1078 130 1104 130" fill="none" stroke="#668c8e" stroke-width="2.7" stroke-linecap="round"/><use xlink:href="#tail" x="1105" y="113"/>
+  <path d="M1056 211C1080 211 1078 184 1104 184" fill="none" stroke="#668c8e" stroke-width="2.7" stroke-linecap="round"/><use xlink:href="#tail" x="1105" y="167"/>
+  <path d="M1056 211C1080 211 1078 238 1104 238" fill="none" stroke="#668c8e" stroke-width="2.7" stroke-linecap="round"/><use xlink:href="#tail" x="1105" y="221"/>
+  <path d="M1056 211C1080 211 1078 292 1104 292" fill="none" stroke="#668c8e" stroke-width="2.7" stroke-linecap="round"/><use xlink:href="#tail" x="1105" y="275"/>
+  <circle cx="1054" cy="211" r="5" fill="#b2e3da" stroke="#157e79" stroke-width="3"/>
+</svg>

@@ -1,0 +1,7 @@
+include README.en.md
+include docs/engine.md docs/usage.md
+include docs/images/kaifra.svg docs/images/kv-pages.svg
+include examples/shared_prefill.py examples/stream_latency.py
+include benchmarks/README.md benchmarks/gemma.py benchmarks/prefill.py
+include tests/*.py
+include tools/verify_package.py

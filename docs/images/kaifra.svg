@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1248" height="392" viewBox="0 0 1248 392" role="img" aria-labelledby="title desc">
+  <title id="title">Kaifra · Inference engine</title>
+  <desc id="desc">Nine shared 64-token chunks fan out into four independent 46-token suffixes. The example computes 760 prefill tokens in one batch.</desc>
+  <defs>
+    <radialGradient id="back" cx=".62" cy=".46" r=".65">
+      <stop stop-color="#113840"/><stop offset=".7" stop-color="#0b1c25"/><stop offset="1" stop-color="#09151e"/>
+    </radialGradient>
+    <linearGradient id="glass" x1=".2" y1="0" x2=".75" y2="1">
+      <stop stop-color="#9afce7" stop-opacity=".97"/><stop offset=".25" stop-color="#4fdfc8" stop-opacity=".8"/>
+      <stop offset=".57" stop-color="#1e958c" stop-opacity=".8"/><stop offset="1" stop-color="#125363" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".2" y2="1">
+      <stop stop-color="#e3fff1"/><stop offset="1" stop-color="#38c6ad"/>
+    </linearGradient>
+    <pattern id="matrix" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1.25" fill="#9bd7cd" opacity=".23"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1248" height="392" rx="19"/></clipPath>
+    <g id="tile" stroke-linejoin="round" transform="skewY(-28)">
+      <path d="M-32-83H28L37-77V82L-22 87L-32 82Z" fill="#0d3f48" stroke="#2a998e" stroke-width="1.6"/>
+      <rect x="-32" y="-83" width="59" height="165" rx="4" fill="url(#glass)" stroke="url(#edge)" stroke-width="2.3"/>
+      <path d="M-21-71H15M-21-59H15M-21-47H15M-21-35H15M-21-23H15M-21-11H15M-21 1H15M-21 13H15M-21 25H15M-21 37H15M-21 49H15M-21 61H15" fill="none" stroke="#c2fff1" opacity=".4" stroke-width="1.4"/>
+      <path d="M27-79 37-77M27 81 37 82" stroke="#7efae3" stroke-width="1.5"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1248" height="392" fill="url(#back)"/>
+    <rect x="445" width="803" height="392" fill="url(#matrix)"/>
+    <path d="M41 34h14m-7-7v14M1193 34h14m-7-7v14M41 358h14m-7-7v14M1193 358h14m-7-7v14" stroke="#52717a" stroke-width="1.8"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="20" letter-spacing="1.5">
+      <text x="64" y="114" fill="#70e4cb" letter-spacing="4.4">INFERENCE ENGINE</text>
+      <text x="65" y="293" fill="#c3d8df">CPU · APPLE GPU · CUDA</text>
+    </g>
+    <text x="55" y="244" fill="#f4fbf9" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="141" letter-spacing="-8">Kaifra</text>
+    <path d="M451 195H937" stroke="#87f1dc" stroke-width="2.4"/>
+    <circle cx="454" cy="195" r="4" fill="#87f1dc"/>
+    <path d="M879 188H934C1000 188 1005 85 1076 85H1172" fill="none" stroke="#e7a27c" stroke-width="2.3"/>
+    <path d="M1083 85h54" stroke="#ff936c" stroke-width="20" stroke-dasharray="6 4"/>
+    <circle cx="1173" cy="85" r="6" fill="#ff9a73" stroke="#301e20" stroke-width="3"/>
+    <path d="M879 193H934C1000 193 1005 159 1076 159H1172" fill="none" stroke="#e7a27c" stroke-width="2.3"/>
+    <path d="M1083 159h54" stroke="#ff936c" stroke-width="20" stroke-dasharray="6 4"/>
+    <circle cx="1173" cy="159" r="6" fill="#ff9a73" stroke="#301e20" stroke-width="3"/>
+    <path d="M879 198H934C1000 198 1005 233 1076 233H1172" fill="none" stroke="#e7a27c" stroke-width="2.3"/>
+    <path d="M1083 233h54" stroke="#ff936c" stroke-width="20" stroke-dasharray="6 4"/>
+    <circle cx="1173" cy="233" r="6" fill="#ff9a73" stroke="#301e20" stroke-width="3"/>
+    <path d="M879 203H934C1000 203 1005 307 1076 307H1172" fill="none" stroke="#e7a27c" stroke-width="2.3"/>
+    <path d="M1083 307h54" stroke="#ff936c" stroke-width="20" stroke-dasharray="6 4"/>
+    <circle cx="1173" cy="307" r="6" fill="#ff9a73" stroke="#301e20" stroke-width="3"/>
+    <use xlink:href="#tile" x="575" y="195" opacity="0.44"/>
+    <use xlink:href="#tile" x="615" y="195" opacity="0.51"/>
+    <use xlink:href="#tile" x="655" y="195" opacity="0.58"/>
+    <use xlink:href="#tile" x="695" y="195" opacity="0.65"/>
+    <use xlink:href="#tile" x="735" y="195" opacity="0.72"/>
+    <use xlink:href="#tile" x="775" y="195" opacity="0.79"/>
+    <use xlink:href="#tile" x="815" y="195" opacity="0.86"/>
+    <use xlink:href="#tile" x="855" y="195" opacity="0.93"/>
+    <use xlink:href="#tile" x="895" y="195" opacity="1.00"/>
+    <g font-family="Menlo, Consolas, monospace" font-size="23">
+      <text x="731" y="59" text-anchor="middle" fill="#9bf8df">9 × 64</text>
+      <text x="1090" y="362" text-anchor="middle" fill="#ffb28f">4 × 46</text>
+    </g>
+    <path d="M545 65V51H662M803 51H932V65" stroke="#83d8c4" opacity=".7" fill="none" stroke-width="1.5"/>
+    <path d="M1016 344v16h15m122 0h19v-16" stroke="#e8916b" stroke-width="1.5" fill="none" opacity=".8"/>
+  </g>
+</svg>
